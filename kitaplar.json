@@ -1,7 +1,142 @@
 {
   "_aciklama": "Her sınıf altına ders ekleyip çıkarabilirsin. 'url' alanındaki {sayfa} yerine, o sayfanın numarası otomatik yazılır. 'ikon' alanı Material Symbols ikon adıdır (fonts.google.com/icons).",
-  "9": [],
-  "10": [],
+  "9": [
+    {
+      "id": "turk-dili-ve-edebiyati",
+      "ad": "Türk Dili ve Edebiyatı",
+      "yayin": "MEB Yayınları",
+      "ikon": "auto_stories",
+      "url": "https://evvelcevap.com/9-sinif-turk-dili-ve-edebiyati-ders-kitabi-cevaplari-meb-sayfa-{sayfa}/"
+    },
+    {
+      "id": "matematik-1",
+      "ad": "Matematik (1. Kitap)",
+      "yayin": "MEB Yayınları",
+      "ikon": "calculate",
+      "url": "https://evvelcevap.com/9-sinif-matematik-ders-kitabi-cevaplari-meb-yayinlari-1-kitap-sayfa-{sayfa}/"
+    },
+    {
+      "id": "matematik-2",
+      "ad": "Matematik (2. Kitap)",
+      "yayin": "MEB Yayınları",
+      "ikon": "calculate",
+      "url": "https://evvelcevap.com/9-sinif-matematik-ders-kitabi-cevaplari-meb-yayinlari-2-kitap-sayfa-{sayfa}/"
+    },
+    {
+      "id": "fizik",
+      "ad": "Fizik",
+      "yayin": "MEB Yayınları",
+      "ikon": "bolt",
+      "url": "https://evvelcevap.com/9-sinif-fizik-ders-kitabi-cevaplari-meb-yayinlari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "kimya",
+      "ad": "Kimya",
+      "yayin": "MEB Yayınları",
+      "ikon": "science",
+      "url": "https://evvelcevap.com/9-sinif-kimya-ders-kitabi-cevaplari-meb-yayinlari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "biyoloji",
+      "ad": "Biyoloji",
+      "yayin": "MEB Yayınları",
+      "ikon": "biotech",
+      "url": "https://evvelcevap.com/9-sinif-biyoloji-ders-kitabi-cevaplari-meb-yayinlari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "tarih",
+      "ad": "Tarih",
+      "yayin": "MEB Yayınları",
+      "ikon": "history_edu",
+      "url": "https://evvelcevap.com/9-sinif-tarih-ders-kitabi-cevaplari-meb-yayinlari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "cografya",
+      "ad": "Coğrafya",
+      "yayin": "MEB Yayınları",
+      "ikon": "public",
+      "url": "https://evvelcevap.com/9-sinif-cografya-ders-kitabi-cevaplari-meb-sayfa-{sayfa}/"
+    },
+    {
+      "id": "din-kulturu",
+      "ad": "Din Kültürü ve Ahlak Bilgisi",
+      "yayin": "MEB Yayınları",
+      "ikon": "mosque",
+      "url": "https://evvelcevap.com/9-sinif-din-kulturu-ders-kitabi-cevaplari-meb-sayfa-{sayfa}/"
+    }
+  ],
+  "10": [
+    {
+      "id": "turk-dili-ve-edebiyati",
+      "ad": "Türk Dili ve Edebiyatı",
+      "yayin": "MEB Yayınları",
+      "ikon": "auto_stories",
+      "url": "https://evvelcevap.com/10-sinif-turk-dili-ve-edebiyati-ders-kitabi-meb-yayinlari-cevaplari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "matematik",
+      "ad": "Matematik",
+      "yayin": "MEB Yayınları",
+      "ikon": "calculate",
+      "url": "https://evvelcevap.com/10-sinif-matematik-kitabi-cevaplari-meb-yayinlari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "fizik",
+      "ad": "Fizik",
+      "yayin": "MEB Yayınları",
+      "ikon": "bolt",
+      "url": "https://evvelcevap.com/10-sinif-fizik-ders-kitabi-meb-yayinlari-cevaplari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "kimya",
+      "ad": "Kimya",
+      "yayin": "MEB Yayınları",
+      "ikon": "science",
+      "url": "https://evvelcevap.com/10-sinif-kimya-ders-kitabi-meb-yayinlari-cevaplari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "biyoloji",
+      "ad": "Biyoloji",
+      "yayin": "MEB Yayınları",
+      "ikon": "biotech",
+      "url": "https://evvelcevap.com/10-sinif-biyoloji-ders-kitabi-meb-yayinlari-cevaplari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "tarih",
+      "ad": "Tarih",
+      "yayin": "MEB Yayınları",
+      "ikon": "history_edu",
+      "url": "https://evvelcevap.com/10-sinif-tarih-kitabi-cevaplari-meb-yayinlari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "cografya",
+      "ad": "Coğrafya",
+      "yayin": "MEB Yayınları",
+      "ikon": "public",
+      "url": "https://evvelcevap.com/10-sinif-cografya-kitabi-cevaplari-meb-yayinlari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "felsefe",
+      "ad": "Felsefe",
+      "yayin": "MEB Yayınları",
+      "ikon": "psychology",
+      "url": "https://evvelcevap.com/10-sinif-felsefe-ders-kitabi-cevaplari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "din-kulturu",
+      "ad": "Din Kültürü ve Ahlak Bilgisi",
+      "yayin": "MEB Yayınları",
+      "ikon": "mosque",
+      "url": "https://evvelcevap.com/10-sinif-din-kulturu-ders-kitabi-meb-yayinlari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "peygamberimizin-hayati",
+      "ad": "Peygamberimizin Hayatı (Seçmeli)",
+      "yayin": "MEB Yayınları",
+      "ikon": "menu_book",
+      "url": "https://evvelcevap.com/10-sinif-peygamberimizin-hayati-ders-kitabi-cevaplari-sayfa-{sayfa}/"
+    }
+  ],
   "11": [
     {
       "id": "turk-dili-ve-edebiyati",
@@ -9,6 +144,34 @@
       "yayin": "MEB Yayınları",
       "ikon": "auto_stories",
       "url": "https://evvelcevap.com/11-sinif-turk-dili-ve-edebiyati-ders-kitabi-cevaplari-meb-yayinlari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "matematik",
+      "ad": "Matematik",
+      "yayin": "MEB Yayınları",
+      "ikon": "calculate",
+      "url": "https://evvelcevap.com/11-sinif-matematik-kitabi-cevaplari-meb-yayinlari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "fizik",
+      "ad": "Fizik",
+      "yayin": "MEB Yayınları",
+      "ikon": "bolt",
+      "url": "https://evvelcevap.com/11-sinif-fizik-kitabi-cevaplari-meb-yayinlari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "kimya",
+      "ad": "Kimya",
+      "yayin": "MEB Yayınları",
+      "ikon": "science",
+      "url": "https://evvelcevap.com/11-sinif-kimya-kitabi-cevaplari-meb-yayinlari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "biyoloji",
+      "ad": "Biyoloji",
+      "yayin": "MEB Yayınları",
+      "ikon": "biotech",
+      "url": "https://evvelcevap.com/11-sinif-biyoloji-kitabi-cevaplari-meb-yayinlari-sayfa-{sayfa}/"
     },
     {
       "id": "tarih",
@@ -25,6 +188,13 @@
       "url": "https://evvelcevap.com/11-sinif-cografya-kitabi-cevaplari-sayfa-{sayfa}/"
     },
     {
+      "id": "felsefe",
+      "ad": "Felsefe",
+      "yayin": "MEB Yayınları",
+      "ikon": "psychology",
+      "url": "https://evvelcevap.com/11-sinif-felsefe-ders-kitabi-cevaplari-sayfa-{sayfa}/"
+    },
+    {
       "id": "din-kulturu",
       "ad": "Din Kültürü ve Ahlak Bilgisi",
       "yayin": "MEB Yayınları",
@@ -32,5 +202,55 @@
       "url": "https://evvelcevap.com/11-sinif-din-kulturu-ders-kitabi-cevaplari-sayfa-{sayfa}/"
     }
   ],
-  "12": []
+  "12": [
+    {
+      "id": "turk-dili-ve-edebiyati",
+      "ad": "Türk Dili ve Edebiyatı",
+      "yayin": "MEB Yayınları",
+      "ikon": "auto_stories",
+      "url": "https://evvelcevap.com/12-sinif-turk-dili-ve-edebiyati-ders-kitabi-cevaplari-meb-yayinlari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "matematik",
+      "ad": "Matematik",
+      "yayin": "MEB Yayınları",
+      "ikon": "calculate",
+      "url": "https://evvelcevap.com/12-sinif-matematik-meb-yayinlari-ders-kitabi-cevaplari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "fizik",
+      "ad": "Fizik",
+      "yayin": "MEB Yayınları",
+      "ikon": "bolt",
+      "url": "https://evvelcevap.com/12-sinif-fizik-meb-yayinlari-ders-kitabi-cevaplari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "kimya",
+      "ad": "Kimya",
+      "yayin": "MEB Yayınları",
+      "ikon": "science",
+      "url": "https://evvelcevap.com/12-sinif-kimya-ders-kitabi-cevaplari-meb-yayinlari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "biyoloji",
+      "ad": "Biyoloji",
+      "yayin": "MEB Yayınları",
+      "ikon": "biotech",
+      "url": "https://evvelcevap.com/12-sinif-biyoloji-ders-kitabi-cevaplari-meb-yayinlari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "inkilap-tarihi",
+      "ad": "T.C. İnkılap Tarihi ve Atatürkçülük",
+      "yayin": "MEB Yayınları",
+      "ikon": "history_edu",
+      "url": "https://evvelcevap.com/12-sinif-inkilap-tarihi-ders-kitabi-cevaplari-meb-yayinlari-sayfa-{sayfa}/"
+    },
+    {
+      "id": "cografya",
+      "ad": "Coğrafya",
+      "yayin": "MEB Yayınları",
+      "ikon": "public",
+      "url": "https://evvelcevap.com/12-sinif-cografya-ders-kitabi-cevaplari-meb-yayinlari-sayfa-{sayfa}/"
+    }
+  ]
 }
